@@ -1,0 +1,8 @@
+body{margin:0;font:17px/1.65 system-ui,sans-serif;color:#1c2430;background:#fff}
+header,main,footer{max-width:720px;margin:auto;padding:24px 20px}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;border-bottom:1px solid #dde2e8}
+header b{margin-right:auto}
+a{color:#0b57a4}
+h1{font-size:2rem;line-height:1.2}
+h2{font-size:1.2rem;margin-top:2rem}
+footer{border-top:1px solid #dde2e8;font-size:.9rem;color:#4b5563}
